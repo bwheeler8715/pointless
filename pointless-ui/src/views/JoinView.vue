@@ -53,7 +53,7 @@ const observeRoomLinked = () => {
             <label for="name" class="font-medium text-sm">Your Name</label>
             <input id="name"
                    v-model="name"
-                   class="rounded w-full text-black outline outline-black/20 px-3 py-2"
+                   class="rounded w-full bg-white text-black outline outline-black/20 px-3 py-2"
                    type="text"/>
         </div>
 
@@ -61,7 +61,7 @@ const observeRoomLinked = () => {
             <label for="roomName" class="font-medium text-sm">Room Name</label>
             <input id="roomName"
                    v-model="roomName"
-                   class="rounded w-full text-black outline outline-black/20 px-3 py-2"
+                   class="rounded w-full bg-white text-black outline outline-black/20 px-3 py-2"
                    type="text"/>
         </div>
 
@@ -71,7 +71,7 @@ const observeRoomLinked = () => {
             <label for="roomId" class="font-medium text-sm">Room Id</label>
             <input id="roomId"
                    v-model="roomId"
-                   class="rounded w-full text-black outline outline-black/20 px-3 py-2"
+                   class="rounded w-full bg-white text-black outline outline-black/20 px-3 py-2"
                    type="text"/>
         </div>
 

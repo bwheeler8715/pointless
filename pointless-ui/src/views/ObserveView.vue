@@ -27,7 +27,7 @@ const observeRoom = async () => {
             <label for="roomName" class="font-medium text-sm">Room Name</label>
             <input id="roomName"
                    v-model="roomName"
-                   class="rounded w-full text-black outline outline-black/20 px-3 py-2"
+                   class="rounded w-full bg-white text-black outline outline-black/20 px-3 py-2"
                    type="text"/>
         </div>
 
@@ -37,7 +37,7 @@ const observeRoom = async () => {
             <label for="roomId" class="font-medium text-sm">Room Id</label>
             <input id="roomId"
                    v-model="roomId"
-                   class="rounded w-full text-black outline outline-black/20 px-3 py-2"
+                   class="rounded w-full bg-white text-black outline outline-black/20 px-3 py-2"
                    type="text"/>
         </div>
 

@@ -13,7 +13,7 @@ const emit = defineEmits(['close']);
     <Teleport to="body">
         <div v-if="isOpen"
              @click.self="emit('close')"
-             class="flex fixed inset-0 z-[100] items-center justify-center bg-black bg-opacity-50">
+             class="flex fixed inset-0 z-[100] items-center justify-center bg-black/50">
             <!-- Modal Content -->
             <div class="rounded-lg w-full max-w-md p-6 mx-4 shadow-xl bg-white">
                 <h3 class="text-xl font-semibold mb-4 text-black">{{ title }}</h3>

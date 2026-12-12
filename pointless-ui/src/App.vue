@@ -20,7 +20,7 @@ const copyToClipboard = () => {
 }
 </script>
 <template>
-    <div class="flex items-center fixed top-0 left-0 right-0 p-4 h-16 px-4 border-b z-50 bg-[var(--color-background)]">
+    <div class="flex items-center fixed top-0 left-0 right-0 p-4 h-16 px-4 border-b w- z-50 bg-[var(--color-background)]">
         <RouterLink to="/" class="px-4 py-2 bg-blue-500 text-white rounded">Home</RouterLink>
         <button v-if="route.meta.inRoom"
                 @click="showInviteModal = true"
@@ -41,7 +41,7 @@ const copyToClipboard = () => {
             <div class="flex gap-2">
                 <input v-model="inviteLink"
                        readonly
-                       class="flex-1 p-2 rounded text-black outline outline-black/20"
+                       class="flex-1 p-2 rounded bg-white text-black outline outline-black/20"
                        type="text"/>
                 <button @click="copyToClipboard"
                         class="rounded px-4 py-2 text-white bg-sky-500 hover:bg-sky-700">

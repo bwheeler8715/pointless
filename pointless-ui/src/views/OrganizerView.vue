@@ -51,12 +51,12 @@ const copyToClipboard = () => {
 
         <input v-model="ticketNumberInput"
                :disabled="room.votingOpen"
-               class="col-span-3 rounded text-black outline outline-black/20"
+               class="col-span-3 rounded bg-white text-black outline outline-black/20"
                type="text"
                placeholder="Ticket #"/>
         <input v-model="ticketSummaryInput"
                :disabled="room.votingOpen"
-               class="col-span-3 rounded text-black outline outline-black/20"
+               class="col-span-3 rounded bg-white text-black outline outline-black/20"
                type="text"
                placeholder="Ticket Summary"/>
         <button @click="openVoting"
@@ -82,7 +82,7 @@ const copyToClipboard = () => {
             <div class="flex gap-2">
                 <input v-model="inviteLink"
                        readonly
-                       class="flex-1 p-2 rounded text-black outline outline-black/20"
+                       class="flex-1 p-2 rounded bg-white text-black outline outline-black/20"
                        type="text"/>
                 <button @click="copyToClipboard"
                         class="rounded px-4 py-2 text-white bg-sky-500 hover:bg-sky-700">
